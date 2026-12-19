@@ -1,0 +1,10 @@
+[
+  {
+    "id": "MC-BARBIER",
+    "title": "Barbier bei Custom-Völkern",
+    "desc": "Beim Öffnen des Barbiers kann der Spielclient bei Custom-Völkern abstürzen. Bitte benutzt den Barbier vorerst nicht. Ein Fix ist in Arbeit.",
+    "priority": "high",
+    "date": "2026-12-19",
+    "status": "inprogress"
+  }
+]
