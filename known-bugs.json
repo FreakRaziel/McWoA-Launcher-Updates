@@ -6,5 +6,45 @@
     "priority": "high",
     "date": "2026-12-19",
     "status": "inprogress"
+  },
+  {
+    "id": "MC-STORMFORGED",
+    "title": "Stormforged: Rüstung und Transmog",
+    "desc": "Einige Kleidungsstücke werden bei Stormforged falsch dargestellt. Das fällt unter anderem bei Hemden und Stiefeln auf und kann auch beim Transmog auftreten.",
+    "priority": "medium",
+    "date": "2026-12-19",
+    "status": "inprogress"
+  },
+  {
+    "id": "MC-VENTHYR-2H",
+    "title": "Venthyr: Zweihand-Kampfanimation",
+    "desc": "Nach normalen Zweihandangriffen kann die Figur kurz in eine A- oder T-Pose springen. Auf dem Testclient bleibt sie mit einer vorläufigen Einhand-Animation in Kampfhaltung. Die richtige Zweihand-Animation fehlt noch.",
+    "priority": "medium",
+    "date": "2026-12-19",
+    "status": "inprogress"
+  },
+  {
+    "id": "MC-VENTHYR-PORTRAIT",
+    "title": "Venthyr: Spielerporträt fehlt",
+    "desc": "Bei Gorr kann das eigene Spielerporträt oben links leer bleiben. Das ist ein separater Anzeigefehler.",
+    "priority": "low",
+    "date": "2026-12-19",
+    "status": "open"
+  },
+  {
+    "id": "MC-LEHRERBUCH",
+    "title": "Lehrerbuch: Höhere Zauberränge",
+    "desc": "Rang 1 wird weiterhin über die Charakterentwicklung gelernt. Höhere Ränge sollen sich mit den normalen Voraussetzungen am Buch ausbilden lassen. Der neue Ablauf wurde auf Nephalem (Test) geprüft und ist noch nicht auf Live.",
+    "priority": "medium",
+    "date": "2026-12-19",
+    "status": "inprogress"
+  },
+  {
+    "id": "MC-MINIMAP-START",
+    "title": "Minimap: Namen einiger Startgebiete fehlen",
+    "desc": "In einigen Startgebieten, etwa im Tal der Prüfungen, wird der Gebietsname über der Minimap nicht angezeigt. Der Fix ist noch offen.",
+    "priority": "low",
+    "date": "2026-12-18",
+    "status": "open"
   }
 ]
