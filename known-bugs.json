@@ -16,7 +16,7 @@
     "status": "inprogress"
   },
   {
-    "id": "MC-VENTHYR-2H",
+    "id": "MC-VENTHYR2H",
     "title": "Venthyr: Zweihand-Kampfanimation",
     "desc": "Nach normalen Zweihandangriffen kann die Figur kurz in eine A- oder T-Pose springen. Auf dem Testclient bleibt sie mit einer vorläufigen Einhand-Animation in Kampfhaltung. Die richtige Zweihand-Animation fehlt noch.",
     "priority": "medium",
@@ -24,7 +24,7 @@
     "status": "inprogress"
   },
   {
-    "id": "MC-VENTHYR-PORTRAIT",
+    "id": "MC-VENTHYRPORTR",
     "title": "Venthyr: Spielerporträt fehlt",
     "desc": "Bei Gorr kann das eigene Spielerporträt oben links leer bleiben. Das ist ein separater Anzeigefehler.",
     "priority": "low",
@@ -40,7 +40,7 @@
     "status": "inprogress"
   },
   {
-    "id": "MC-MINIMAP-START",
+    "id": "MC-MINIMAPSTART",
     "title": "Minimap: Namen einiger Startgebiete fehlen",
     "desc": "In einigen Startgebieten, etwa im Tal der Prüfungen, wird der Gebietsname über der Minimap nicht angezeigt. Der Fix ist noch offen.",
     "priority": "low",
