@@ -18,7 +18,7 @@
   {
     "id": "MC-VENTHYR2H",
     "title": "Venthyr: Zweihand-Kampfanimation",
-    "desc": "Nach normalen Zweihandangriffen kann die Figur kurz in eine A- oder T-Pose springen. Auf dem Testclient bleibt sie mit einer vorläufigen Einhand-Animation in Kampfhaltung. Die richtige Zweihand-Animation fehlt noch.",
+    "desc": "Der Live-Patch verhindert den Rückfall in die A- oder T-Pose mit einer vorläufigen Animation. Die eigene Zweihand-Animation fehlt noch.",
     "priority": "medium",
     "date": "2026-12-19",
     "status": "inprogress"
@@ -34,17 +34,41 @@
   {
     "id": "MC-LEHRERBUCH",
     "title": "Lehrerbuch: Höhere Zauberränge",
-    "desc": "Rang 1 wird weiterhin über die Charakterentwicklung gelernt. Höhere Ränge sollen sich mit den normalen Voraussetzungen am Buch ausbilden lassen. Der neue Ablauf wurde auf Nephalem (Test) geprüft und ist noch nicht auf Live.",
+    "desc": "Höhere Zauberränge sind seit dem Client-Patch über das Lehrerbuch verfügbar. Rang 1 läuft weiterhin über die Charakterentwicklung.",
     "priority": "medium",
     "date": "2026-12-19",
-    "status": "inprogress"
+    "status": "closed"
   },
   {
     "id": "MC-MINIMAPSTART",
     "title": "Minimap: Namen einiger Startgebiete fehlen",
-    "desc": "In einigen Startgebieten, etwa im Tal der Prüfungen, wird der Gebietsname über der Minimap nicht angezeigt. Der Fix ist noch offen.",
+    "desc": "Die Anzeige der Startgebietsnamen wurde teilweise korrigiert. Falls ein Gebiet weiter keinen Namen zeigt, bitte Gebiet und Standort nennen.",
     "priority": "low",
     "date": "2026-12-18",
+    "status": "open"
+  },
+  {
+    "id": "MC-KULTIRAN-HELM",
+    "title": "Kul Tiraner: Helme und Kopf-Transmogs",
+    "desc": "Die Passform einiger Helme ist weiterhin fehlerhaft. Als Übergang werden Helme und Kopf-Transmogs ausgeblendet. Ausrüstung und Werte bleiben unverändert.",
+    "priority": "low",
+    "date": "2026-12-21",
+    "status": "open"
+  },
+  {
+    "id": "MC-ALCHEMIE-TEXT",
+    "title": "Deutsch: Alchemielehrling falsch geschrieben",
+    "desc": "Die Schreibweise im Alchemiebuch wurde im Client-Hotfix 1.4 korrigiert und im Spiel geprüft.",
+    "priority": "low",
+    "date": "2026-12-21",
+    "status": "closed"
+  },
+  {
+    "id": "MC-CUSTOM-STIMMEN",
+    "title": "Custom-Völker: fehlende oder falsche Stimmen",
+    "desc": "Das deutsche Stimmenpaket ist im Hotfix 1.4 enthalten. Beim Pandaren ist „Kein Ziel“ bestätigt; bei Kul Tiranern sind weitere Zeilen geprüft. Die Abdeckung bei den übrigen Völkern bleibt offen.",
+    "priority": "medium",
+    "date": "2026-12-21",
     "status": "open"
   }
 ]
